@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LUNA - AI Fashion Muse Campaign | Digital Identity & Luxury</title>
+    
+    <script async defer src="%VITE_ANALYTICS_ENDPOINT%/script.js" data-website-id="%VITE_ANALYTICS_WEBSITE_ID%"></script>
+    <style>
+      /* Estilos básicos para garantir que o design de image_4.png apareça */
+      body { background-color: #121212; color: #f4f4f4; font-family: sans-serif; }
+      h1, h2, h3, h4 { font-family: serif; text-transform: uppercase; color: #c5a059; }
+      #root { display: flex; flex-direction: column; align-items: center; padding: 50px; text-align: center; }
+      .manifesto { max-width: 800px; margin-top: 50px; }
+      .tech-stack { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 50px; width: 100%; max-width: 1200px; }
+      .tech-item, .analytics { border: 1px solid #333; padding: 20px; text-align: left; }
+    </style>
+  </head>
+  <body>
+    <div id="root">
+      <h1>LUNA</h1>
+      <p>AI Fashion Muse | Digital Exploration</p>
+      
+      <div class="manifesto">
+        <h2>DEFINING THE DIGITAL AGE</h2>
+        <p>Luna is more than a creation; she is a canvas. A collaboration of algorithmic precision and high fashion aesthetics, exploring the new frontier of digital identity and human connection. This campaign showcases the intricate synthesis of technological innovation and luxury, setting a new standard for a future without boundaries.</p>
+      </div>
+      
+      <div class="tech-stack">
+        <div class="analytics">
+          <h4>REAL-TIME ANALYTICS (UMAMI)</h4>
+          <p>Live Viewers: 4,512</p>
+          <p>Active Users: 1,890</p>
+        </div>
+        <div class="tech-item">
+          <h4>SYNTHESIS ENGINE</h4>
+          <p>Digital Human Realism, Cinematic Chiaroscuro Lighting</p>
+        </div>
+        <div class="tech-item">
+          <h4>RESOLUTION</h4>
+          <p>8K Hyper-realistic Textures, Detailed Skin Detail</p>
+        </div>
+        <div class="tech-item">
+          <h4>PHOTOGRAPHY STANDARDS</h4>
+          <p>Phase One XF Technical Quality, Cinematic Grain</p>
+        </div>
+      </div>
+    </div>
+  </body>
+}</html>
